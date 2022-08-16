@@ -13,7 +13,13 @@ Die folgenden Kommandos starten den Service. Sie müssen in einer Eingabeaufford
     docker-compose -p openremote up
 ```
 Der Service ist nun unter der URL [https://localhost](https://localhost) zugänglich und kann über den Adminzugang in Betrieb genommen werden
+#### Adminzugang
+Username: admin
+Passwort: secret
 
+Dieser kann innerhalb der Plattform oder im vorhinein durch Anpassen der docker-compose.yml verändert werden.
+
+## Konfiguration: docker-compose.yml
 ## Datenquellen hinzufügen / konfigurieren 
 ## Regeln Hinzufügen
 ### Flow
