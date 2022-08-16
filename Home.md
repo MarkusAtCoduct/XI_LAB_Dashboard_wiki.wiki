@@ -7,3 +7,4 @@ Das Dashboard basiert auf der open source Plattform [OpenRemote 3](https://openr
 ### Flow
 ### When-Then
 ### Groovy
+## Dashboards hinzufügen / konfigurieren
