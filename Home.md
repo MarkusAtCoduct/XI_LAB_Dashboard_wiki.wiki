@@ -6,7 +6,7 @@ Verifizieren Sie die erfolgreiche Installation mithilfe des Kommandos: `docker-c
 
 Das herunterladen, sowie starten aller erforderlichen Daten wird automatisch anhand der vorkonfigurierten docker-compose.yml (Link einfügen) Datei vorgenommen. Diese muss heruntergeladen und in einen beliebigen Ordner abgelegt werden.
 
-Die folgenden Kommandos starten den Service. Sie müssen in einer Eingabeaufforderung im Ordner der die docker-compose.yml Datei enthält ausgeführt werden (`cd [/pfad/zu/docker-compose.yml]`)
+Die folgenden Kommandos starten den Service. Sie müssen in einer Eingabeaufforderung im Ordner der die docker-compose.yml Datei enthält ausgeführt werden (`cd /pfad/zu/docker-compose.yml`)
 
 ```
     docker-compose pull
