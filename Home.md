@@ -27,5 +27,9 @@ Dieser kann innerhalb der Plattform oder im vorhinein durch Anpassen der docker-
 ### Groovy
 ## Dashboards hinzufügen / konfigurieren
 
+## Vorkonfigurierte Datenbanken
+Im Wurzelverzeichnis dieses Repos befinden sich vorkonfigurierte Datenbanken, die nach belieben aufgespielt werden können.  
+Sie dienen der Veranschaulichung der Erstellung von Datenquellen und bilden bestimmte Szenarien ab.  
+
 
 `docker exec -i custom-postgresql-1 /bin/bash -c "PGPASSWORD=postgres psql --username postgres openremote" < ./test.sql`
