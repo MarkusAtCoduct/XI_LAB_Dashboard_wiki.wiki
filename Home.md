@@ -26,3 +26,6 @@ Dieser kann innerhalb der Plattform oder im vorhinein durch Anpassen der docker-
 ### When-Then
 ### Groovy
 ## Dashboards hinzufügen / konfigurieren
+
+
+`docker exec -i custom-postgresql-1 /bin/bash -c "PGPASSWORD=postgres psql --username postgres openremote" < ./test.sql`
