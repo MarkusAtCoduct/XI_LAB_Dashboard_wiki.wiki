@@ -26,7 +26,7 @@ Zur rudimentären Konfiguration des Service dient die `docker-compose.yml`. Sie 
 
 
 ### SMPT Server einbinden  
-Innerhalb der `docker-compose.yml` befindet sich eine Sektion die durch die durch den Kommentar `#SMTP setup` gekennzeichnet ist
+Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die durch den Kommentar `#SMTP setup` gekennzeichnet ist. Hier lassen sich 
 
 ```
     OR_EMAIL_HOST: ${OR_EMAIL_HOST:-}
@@ -48,7 +48,7 @@ Innerhalb der `docker-compose.yml` befindet sich eine Sektion die durch die durc
 Im Wurzelverzeichnis dieses Repos befinden sich vorkonfigurierte Datenbanken, die nach belieben aufgespielt werden können.  
 Sie dienen der Veranschaulichung der Erstellung von Datenquellen und bilden bestimmte Szenarien ab.  
 
-Zum Aufspielen der verschiendenen Datenbanken, wird der Service wie zuvor beschrieben gestartet. Nachdem verifiziert wurde, dass die Plattform erreichbar und interaktiv ist, kann das unten aufgeführte Kommando in einer Eingabeaufforderung ausgeführt werden. Hierbei ist zu beachten, dass der `"Datenbankname"` zuvor durch die gewünschte Datenbank zu ersetzen ist.  
+Zum Aufspielen der verschiendenen Datenbanken, wird der Service wie zuvor beschrieben gestartet. Nachdem verifiziert wurde, dass die Plattform erreichbar und interaktiv ist, kann das unten aufgeführte Kommando in einer Eingabeaufforderung ausgeführt werden. Hierbei ist zu beachten, dass `Datenbankname` zuvor durch die gewünschte Datenbank zu ersetzen ist.  
 Hierfür stehen zur Verfügung:
 * `bewässerungstechnik.sql`
 * `beispielKonfiguration.sql`
