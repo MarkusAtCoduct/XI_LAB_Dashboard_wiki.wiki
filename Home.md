@@ -50,8 +50,8 @@ Sie dienen der Veranschaulichung der Erstellung von Datenquellen und bilden best
 
 Zum Aufspielen der verschiendenen Datenbanken, wird der Service wie zuvor beschrieben gestartet. Nachdem verifiziert wurde, dass die Plattform erreichbar und interaktiv ist, kann das unten aufgeführte Kommando in einer Eingabeaufforderung ausgeführt werden. Hierbei ist zu beachten, dass der `"Datenbankname"` zuvor durch die gewünschte Datenbank zu ersetzen ist.  
 Hierfür stehen zur Verfügung:
-* "bewässerungstechnik.sql"
-* "beispielKonfiguration.sql"
+* `bewässerungstechnik.sql`
+* `beispielKonfiguration.sql`
 # 
 
 ```
