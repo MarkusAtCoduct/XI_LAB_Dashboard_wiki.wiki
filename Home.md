@@ -13,13 +13,30 @@ Die folgenden Kommandos starten den Service. Sie müssen in einer Eingabeaufford
     docker-compose -p openremote up
 ```
 Der Service ist nun unter der URL [https://localhost](https://localhost) zugänglich und kann über den Adminzugang in Betrieb genommen werden
-#### Adminzugang
+#
+### Adminzugang
 Username: admin  
 Passwort: secret  
 
 Dieser kann innerhalb der Plattform oder im vorhinein durch Anpassen der docker-compose.yml verändert werden.
+#
 
 ## Konfiguration: docker-compose.yml
+Zur rudimentären Konfiguration des Service dient die `docker-compose.yml`. Sie bietet die Möglichkeit einzelne anwendungsspezifische Umgebungsvariablen zu verändern, um beispielsweise einen SMTP Server einzubinden oder das Admin Passwort festzulegen. 
+
+
+### SMPT Server einbinden  
+Innerhalb der `docker-compose.yml` befindet sich eine Sektion die durch die durch den Kommentar `#SMTP setup` gekennzeichnet ist
+
+```
+    OR_EMAIL_HOST: ${OR_EMAIL_HOST:-}
+    OR_EMAIL_USER: ${OR_EMAIL_USER:-}
+    OR_EMAIL_PASSWORD: ${OR_EMAIL_PASSWORD:-}
+    OR_EMAIL_X_HEADERS: ${OR_EMAIL_X_HEADERS:-}
+    OR_EMAIL_FROM: ${OR_EMAIL_FROM:-}
+    OR_EMAIL_ADMIN: ${OR_EMAIL_ADMIN:-}
+```
+
 ## Datenquellen hinzufügen / konfigurieren 
 ## Regeln Hinzufügen
 ### Flow
@@ -31,5 +48,10 @@ Dieser kann innerhalb der Plattform oder im vorhinein durch Anpassen der docker-
 Im Wurzelverzeichnis dieses Repos befinden sich vorkonfigurierte Datenbanken, die nach belieben aufgespielt werden können.  
 Sie dienen der Veranschaulichung der Erstellung von Datenquellen und bilden bestimmte Szenarien ab.  
 
+Zum Aufspielen der verschiendenen Datenbanken, wird der Service wie zuvor beschrieben gestartet. Nachdem verifiziert wurde, dass die Plattform erreichbar und interaktiv ist, kann das unten aufgeführte Kommando in einer Eingabeaufforderung ausgeführt werden. Hierbei ist zu beachten, dass der `"Datenbankname"` zuvor durch die gewünschte Datenbank zu ersetzen ist.
+# 
 
-`docker exec -i custom-postgresql-1 /bin/bash -c "PGPASSWORD=postgres psql --username postgres openremote" < ./test.sql`
+```
+docker exec -i custom-postgresql-1 /bin/bash -c "PGPASSWORD=postgres psql --username postgres openremote" < ./Datenbankname.sql
+```
+#
