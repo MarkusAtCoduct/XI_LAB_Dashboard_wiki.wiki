@@ -70,4 +70,4 @@ Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.
 #
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
 # 
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_03.png" alt="03" width="300"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
