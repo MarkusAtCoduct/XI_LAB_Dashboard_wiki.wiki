@@ -45,6 +45,9 @@ Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die dur
 ## Dashboards hinzufügen / konfigurieren
 Um ein neues Dashboard hinzuzufügen, muss auf den Reiter **`Dashboards`** auf der Plattform navigiert werden. Hier wird dann durch klicken auf das **`+`** Symbol und auswählen einer Größe ein neues Dashboard angelegt. Dieses hat standardmäßig den Namen **"Dashboard[aufsteigende Ziffer]"** und kann durch klicken der **`Modify`** Schaltfläche bearbeitet werden.  
 Die auf der rechten Seite befindlichen `WIDGETS` lassen sich nun durch ziehen auf dem Dashboard platzieren sowie skalieren. Erneutes klicken auf ein platziertes Widget versetzt es in den Bearbeitungsmodus. Hier können dem Widget über die Schaltfläche **`+ Attribute`** beliebig viele Attribute von Datenquellen hinzugefügt werden.  
+  
+Ein Widget kann von einem Dashboard gelöscht werden, indem es in den Bearbeitungsmodus versetzt wird und die unten-rechts befindliche Schaltfläche **`Delete Component`** geklickt wird.  
+  
 Um ein Dashboard zu speichern kann die Schaltfläche **`Save`** geklickt werden.
 
 ## Vorkonfigurierte Datenbanken  
