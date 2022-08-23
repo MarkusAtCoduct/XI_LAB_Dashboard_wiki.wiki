@@ -66,6 +66,6 @@ Hierfür muss zunächst der OpenRemote Service gestartet und wie gewünscht mit 
 Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.org/download/) voraus.
 
 
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="drawing" width="300"/>
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_02".png" alt="drawing" width="300"/>
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_03.png" alt="drawing" width="300"/>
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="300"/>
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_02".png" alt="02" width="300"/>
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_03.png" alt="03" width="300"/>
