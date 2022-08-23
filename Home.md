@@ -82,7 +82,8 @@ Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank
 </p> 
 </details>  
   
-Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden.
+Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden. Ebenso muss das Passwort angegeben werden, dieses ist standardmäßig `postgres`.  
+Nun kann die Schaltfläche "Save" geklickt werden und die Software verbindet sich mit der Datenbank.  
   
 <details>
 <summary>Bild anzeigen..</summary> 
@@ -94,20 +95,20 @@ Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `
 <details>
 <summary>Bild anzeigen..</summary> 
 <p align="center">   
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_04.png" alt="03" width="300"/>  
 </p> 
 </details>  
 
 <details>
 <summary>Bild anzeigen..</summary> 
 <p align="center">   
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_05.png" alt="03" width="300"/>  
 </p> 
 </details>  
 
 <details>
 <summary>Bild anzeigen..</summary> 
 <p align="center">   
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_06.png" alt="03" width="300"/>  
 </p> 
 </details>  
