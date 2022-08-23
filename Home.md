@@ -63,9 +63,11 @@ Sollte eine eigene Initialkonfiguration benötigt werden, so ist das Erstellen e
 Hierfür muss zunächst der OpenRemote Service gestartet und wie gewünscht mit Datenquellen, Regeln und Dashboards gefüllt werden.
   
   
-Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.org/download/) voraus.
+Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.org/download/) voraus.  
 
 
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="300"/>  
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_02.png" alt="02" width="300"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="300"/>
+#
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
+# 
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_03.png" alt="03" width="300"/>  
