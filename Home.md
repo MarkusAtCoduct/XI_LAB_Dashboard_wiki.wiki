@@ -44,7 +44,7 @@ Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die dur
 ### Groovy
 ## Dashboards hinzufügen / konfigurieren
 
-## Vorkonfigurierte Datenbanken
+## Vorkonfigurierte Datenbanken  
 Im Wurzelverzeichnis dieses Repos befinden sich vorkonfigurierte Datenbanken, die nach belieben aufgespielt werden können.  
 Sie dienen der Veranschaulichung der Erstellung von Datenquellen und bilden bestimmte Szenarien ab.  
 
