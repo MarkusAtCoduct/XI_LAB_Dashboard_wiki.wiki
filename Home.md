@@ -89,4 +89,25 @@ Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `
 <p align="center">   
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
 </p> 
-</details>
+</details>  
+
+<details>
+<summary>Bild anzeigen..</summary> 
+<p align="center">   
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+</p> 
+</details>  
+
+<details>
+<summary>Bild anzeigen..</summary> 
+<p align="center">   
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+</p> 
+</details>  
+
+<details>
+<summary>Bild anzeigen..</summary> 
+<p align="center">   
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
+</p> 
+</details>  
