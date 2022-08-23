@@ -69,9 +69,10 @@ Nach dem Starten der Software, muss eine Verbindung zur Datenbank hergestellt we
   
     
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="250"/>  
-  
-  
-  
+<br>
+<br>
+<br>
+<br>
 Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
 
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="250"/>
