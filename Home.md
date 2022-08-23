@@ -68,14 +68,14 @@ Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.
 Nach dem Starten der Software, muss eine Verbindung zur Datenbank hergestellt werden. Dazu klickt man auf die Schaltfläche `"Object" -> "Register" -> "Server"`.  
   
     
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="250"/>
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="300" />
 #  
   
 Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
 <br>
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="250"/>
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
 <br>
 <br>
 Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden.
 <br>
-<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="250"/>  
+<img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
