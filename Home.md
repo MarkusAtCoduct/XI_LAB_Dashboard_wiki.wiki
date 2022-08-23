@@ -58,3 +58,9 @@ Hierfür stehen zur Verfügung:
 docker exec -i custom-postgresql-1 /bin/bash -c "PGPASSWORD=postgres psql --username postgres openremote" < ./Datenbankname.sql
 ```
 #
+##Datenbank Vorkonfigurieren
+Sollte eine eigene Initialkonfiguration benötigt werden, so ist das Erstellen eines eigenen Datenbankdump (der Inhalt einer bestehenden Datenbank wird in einer Datei zusammengefasst) notwendig.  
+Hierfür muss zunächst der OpenRemote Service gestartet und wie gewünscht mit Datenquellen, Regeln und Dashboards gefüllt werden.
+  
+  
+Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.org/download/) voraus.
