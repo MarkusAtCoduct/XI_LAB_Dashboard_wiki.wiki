@@ -71,12 +71,11 @@ Nach dem Starten der Software, muss eine Verbindung zur Datenbank hergestellt we
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="250"/>  
 <br>
 <br>
-<br>
-<br>
 Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
-
+<br>
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="250"/>
-
-# 
-
+<br>
+<br> 
+Daraufhin kann in den Reiter `"Connection"` gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden.
+<br>
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="250"/>  
