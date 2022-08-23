@@ -43,6 +43,7 @@ Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die dur
 ### When-Then
 ### Groovy
 ## Dashboards hinzufügen / konfigurieren
+Um ein neues Dashboard hinzuzufügen, muss auf den Reiter `"Dashboards"` auf der Plattform navigiert werden. Hier wird dann durch klicken auf das "+" Symbol und auswählen einer Größe ein neues Dashboard angelegt. Dieses hat standardmäßig den Namen "Dashboard[aufsteigende Ziffer]" und kann durch klicken der `Modify` Schaltfläche bearbeitet werden.
 
 ## Vorkonfigurierte Datenbanken  
 Im Wurzelverzeichnis dieses Repos befinden sich vorkonfigurierte Datenbanken, die nach belieben aufgespielt werden können.  
