@@ -95,7 +95,8 @@ Nun kann die Schaltfläche "Save" geklickt werden und die Software verbindet sic
 </details>  
   
 #
-Text
+Nun kann die Datenbank im "Browser" durch klicken auf `openremote -> Databases -> openremote` aufgeklappt werden.
+  
 <details>
 <summary>Bild anzeigen..</summary> 
 <p align="center">   
@@ -104,7 +105,7 @@ Text
 </details> 
   
 #
-Text 
+Unter dem Reiter "Tools" kann jetzt der Eintrag "Backup..." gewählt werden, woraufhin sich dessen Konfigurationsfenster öffnet.
 
 <details>
 <summary>Bild anzeigen..</summary> 
@@ -114,7 +115,7 @@ Text
 </details>  
   
 #
-Text
+Als letzter Schritt muss nun lediglich ein Dateiname und ein Speicherort für die zu exportierende Datenbank gewählt und auf die Schaltfläche "Backup" geklickt werden.
 
 <details>
 <summary>Bild anzeigen..</summary> 
@@ -122,3 +123,6 @@ Text
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_06.png" alt="03" width="300"/>  
 </p> 
 </details>  
+  
+#
+Die Datenbank íst nun als .sql Datei am zuvor ausgewählten Speicherort zu finden und kann wie die anderen zuvor konfigurierten Datenbanken nach belieben in den Service eingespielt werden.
