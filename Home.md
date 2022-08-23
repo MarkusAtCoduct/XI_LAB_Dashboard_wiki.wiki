@@ -73,14 +73,18 @@ Nach dem Starten der Software, muss eine Verbindung zur Datenbank hergestellt we
 </p> 
 </details>  
   
+
+Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
 <details>
 <summary>Bild anzeigen..</summary> 
-Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
 <p align="center">   
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
 </p> 
 </details>
 Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden.
+<details>
+<summary>Bild anzeigen..</summary> 
 <p align="center">   
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_03.png" alt="03" width="300"/>  
 </p> 
+</details>
