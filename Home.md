@@ -66,11 +66,12 @@ Hierfür muss zunächst der OpenRemote Service gestartet und wie gewünscht mit 
 Die hier beschriebene Methode setzt die Software [pgAdmin4](https://www.pgadmin.org/download/) voraus.  
 
 Nach dem Starten der Software, muss eine Verbindung zur Datenbank hergestellt werden. Dazu klickt man auf die Schaltfläche `"Object" -> "Register" -> "Server"`.  
-  
+<details>
+<summary>Bild anzeigen..</summary>  
 <p align="center">    
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgAdmin_01.png" alt="01" width="300"/>
 </p> 
-  
+</details>
 Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank `"openremote"` eingetragen werden muss.
 <p align="center">   
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
