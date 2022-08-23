@@ -80,8 +80,10 @@ Ein Fenster öffnet sich, unter dessen `"General"` Reiter der Name der Datenbank
 <p align="center">   
 <img src="https://github.com/MarkusAtCoduct/XI_LAB_Dashboard_wiki/blob/main/images/pgadmin_02.png" alt="02" width="300"/>
 </p> 
-</details>
+</details>  
+  
 Daraufhin kann in den Reiter ´"Connection"´ gewechselt werden. Hier muss der `Hostname` "localhost" eingetragen und der `Port` zu "5433" geändert werden.
+  
 <details>
 <summary>Bild anzeigen..</summary> 
 <p align="center">   
