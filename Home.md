@@ -26,7 +26,7 @@ Zur rudimentären Konfiguration des Service dient die `docker-compose.yml`. Sie 
 
 
 ### SMPT Server einbinden  
-Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die durch den Kommentar `#SMTP setup` gekennzeichnet ist. Hier lassen sich 
+Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die durch den Kommentar `#SMTP setup` gekennzeichnet ist. Hier lassen sich die relevanten Daten eines SMTP Servers eintragen. Dieser dient dann dem Versand von E-mails an die User, beispielsweise bei auslösen einer vorher eingestellten Regel.
 
 ```
     OR_EMAIL_HOST: ${OR_EMAIL_HOST:-}
@@ -36,7 +36,16 @@ Innerhalb der `docker-compose.yml` befindet sich eine Sektion, die durch die dur
     OR_EMAIL_FROM: ${OR_EMAIL_FROM:-}
     OR_EMAIL_ADMIN: ${OR_EMAIL_ADMIN:-}
 ```
-
+### Admin Passwort verändern
+Durch den Kommentar `#Server setup` gekennzeichnet befinden sich die Konfigurationsparameter für:
+* .. den Hostnamen (also die IP auf der der Service zu erreichen ist)
+* .. das Admin Passwort (das Passwort, welches dem Usernamen "Admin" zugewiesen ist und zur initialen Konfiguration nötig ist)
+* .. den SSL Port (der Port auf den der Proxy Server der den Service hostet)
+```
+    OR_HOSTNAME: ${OR_HOSTNAME:-localhost}
+    OR_ADMIN_PASSWORD: ${OR_ADMIN_PASSWORD:-secret}
+    OR_SSL_PORT: ${OR_SSL_PORT:-443}
+```
 ## Datenquellen hinzufügen / konfigurieren 
 ## Regeln Hinzufügen
 ### Flow
